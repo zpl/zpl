@@ -1,6 +1,6 @@
 <img src="./header.svg" alt="Denis Shirokov" width="100%"/>
 
-Founder of **[Rexuni](https://rexuni.com)** — a software studio that designs and builds mobile apps, web platforms and AI features, then keeps them running. Since 2001.
+Founder & CTO of **[Rexuni](https://rexuni.com)** — an AI-native engineering team. From idea to working MVP in days, not months. Writing software since 2001.
 
 **Now**
 - 🤖 Agentic development — tooling that lets AI coding agents ship real work
@@ -9,5 +9,5 @@ Founder of **[Rexuni](https://rexuni.com)** — a software studio that designs a
 
 **Stack:** Python · TypeScript · Rust · Kubernetes · ArgoCD · OpenTofu · Cloudflare
 
-📫 [rexuni.com](https://rexuni.com)
+📫 [rexuni.com](https://rexuni.com) · [Rexuni on LinkedIn](https://www.linkedin.com/company/rexuni)
 
